@@ -1,0 +1,83 @@
+# -------------------------
+# OS-specific junk
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Python / packaging
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# -------------------------
+# Virtual environments (keep your 8GB venv out of git)
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------
+# Jupyter
+# -------------------------
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# -------------------------
+# Build / dist / cache
+# -------------------------
+build/
+dist/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.pyre/
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------
+# Data & artifacts (don’t push big files)
+# -------------------------
+data/
+models/
+outputs/
+
+# If you want to keep small metrics/plots in git, un-comment these:
+# !outputs/metrics/**
+# !outputs/figures/**
+# (You can also drop tiny placeholders like outputs/metrics/.gitkeep)
+
+# -------------------------
+# Model/checkpoint files anywhere (extra safety)
+# -------------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+
+# -------------------------
+# Logs / experiment trackers
+# -------------------------
+logs/
+*.log
+wandb/
+mlruns/
+tensorboard/

@@ -1,0 +1,29 @@
+# Core scientific stack
+numpy==2.1.2
+pandas==2.3.2
+scikit-learn==1.7.2
+matplotlib==3.10.6
+seaborn==0.13.2
+
+# Imaging / I/O
+pillow==11.0.0
+opencv-python==4.12.0.88
+
+# Training utilities
+tqdm==4.67.1
+torchmetrics==1.8.2
+einops==0.8.1
+
+# ONNX runtime & export
+onnx==1.19.0
+onnxruntime-gpu==1.22.0
+
+# Jupyter stack
+jupyter==1.1.1
+jupyterlab==4.4.7
+ipykernel==6.30.1
+
+# NOTE:
+# PyTorch (torch/torchvision/torchaudio) is intentionally omitted here to avoid
+# hard-coding a CUDA-specific wheel. See requirements-gpu-cu12x.txt below or
+# install from https://pytorch.org/get-started/ as appropriate for your system.
